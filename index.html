@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>better than spotify</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Lora:ital,wght@1,600&family=Quicksand:wght@500&family=Oswald:wght@600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header>
+  <span class="brand">cool shit</span>
+  <nav>
+    <button id="login" class="btn solid" hidden>Sign in with Spotify</button>
+    <button id="libBtn" aria-controls="library" hidden>Hide songs</button>
+    <button id="me" aria-label="Account" hidden></button>
+    <div id="account" class="pop" hidden><p id="name"></p><button id="logout">Log out</button></div>
+  </nav>
+</header>
+
+<aside id="library" hidden>
+  <input id="q" type="search" placeholder="Search songs or artists" aria-label="Search songs or artists">
+  <div class="tabs"><button id="tabLiked">Liked songs</button><button id="tabLists">Playlists</button></div>
+  <ul id="list"></ul>
+</aside>
+
+<div id="devices" class="pop" hidden></div>
+
+<footer>
+  <img id="art" alt="" hidden>
+  <div class="meta">
+    <h1 id="title">A quiet night</h1>
+    <p id="artist">Sign in and choose a song</p>
+  </div>
+  <div class="transport">
+    <button id="prev" aria-label="Previous">⏮</button>
+    <button id="play" aria-label="Play or pause">▶</button>
+    <button id="next" aria-label="Next">⏭</button>
+  </div>
+  <span id="now">0:00</span>
+  <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+  <span id="dur">0:00</span>
+  <input id="vol" type="range" min="0" max="100" value="70" aria-label="Volume">
+  <div class="extra"><button id="lyricsBtn">Lyrics</button><button id="devicesBtn">Devices</button></div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
